@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="DhurtadoTaller1.Views.vFormulario"
+             Title="vFormulario">
+    <ScrollView>
+    <VerticalStackLayout 
+        Padding="20"
+        Spacing="20">
+        <Label 
+            Text="FASE A - GRADO"
+            FontSize="25"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center"
+            TextColor="Blue"/>
+
+            <Label Text="Formulario de registro complete la sigueinte informacion para realizar la Inscripcion"
+               VerticalOptions="Start"
+               FontSize="15"/>
+
+            <Label Text="Identifiacion: "
+               FontSize="15"
+               TextColor="Blue"
+               />
+
+            <Entry x:Name="txtIdentificacion"
+               Placeholder="Ingrese su Identificacion"
+               FontSize="15"
+               Keyboard="Numeric"
+              />
+
+            <Label Text="Apellidos"
+               FontSize="15"
+               TextColor="Blue"/>
+
+            <Entry x:Name="txtApellidos"
+               Placeholder="Ingrese sus Apellidos"
+               FontSize="15"
+               />
+            <Label Text="Nombres Completos"
+               FontSize="15"
+               TextColor="Blue"/>
+            <Entry x:Name="txtNombresC"
+               FontSize="15"
+               Placeholder="Ingrese sus Nombres"
+               />
+            <Label Text="Telefono"
+               FontSize="15"
+               TextColor="Blue"/>
+            <Entry x:Name="txtTelefono"
+               Placeholder="Ingrese su Telefono"
+               FontSize="15"
+               Keyboard="Numeric"
+               />
+            <Label Text="Correo Personal"
+               FontSize="15"
+               TextColor="Blue"/>
+            <Entry x:Name="txtCorreo"
+               FontSize="15"
+               Placeholder="Ingrese su Correo"
+               Keyboard="Email"
+               />
+            <Label Text="Confirmar Correo"
+               FontSize="15"
+               TextColor="Blue"/>
+            <Entry x:Name="txtCcorreo"
+               Placeholder="Ingrese su Correo"
+               FontSize="15"
+               Keyboard="Email"/>
+
+            <Label Text="Carrera"
+               TextColor="Blue"
+               FontSize="15"/>
+            <Entry x:Name="txtCarrera"
+               FontSize="15"
+               Placeholder="Ingrese su Carrera"
+               />
+            <Label Text="Modalidad"
+               FontSize="15"
+               TextColor="Blue"/>
+            <Entry x:Name="txtModalidad"
+               Placeholder="Ingrese su modalidad"
+               FontSize="15"
+               />
+            <Label Text="Campus"
+               FontSize="15"
+               TextColor="Blue"/>
+            <Entry x:Name="txtCampus"
+               Placeholder="Ingrese su Campus"
+               FontSize="15"
+               />
+
+            <Image Source="talleruno.png"
+                   MaximumHeightRequest="150"
+                   HorizontalOptions="End"
+                   />
+
+            <Button x:Name="btnEnviar"
+                Text="Enviar Inscripcion"
+                BackgroundColor="CadetBlue"
+                Clicked="btnEnviar_Clicked"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
